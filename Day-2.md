@@ -26,6 +26,10 @@
     - laser cutting of badges
 
 
+https://github.com/user-attachments/assets/8abb4810-e8bc-48ac-89bd-4879e062724c
+
+
+
 ![WhatsApp GIF 2025-06-24 at 16 11 01](https://github.com/user-attachments/assets/4688afab-f686-42c6-bacf-11bdaec65e89)
 
 
