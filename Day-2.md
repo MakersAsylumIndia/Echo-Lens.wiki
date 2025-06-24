@@ -24,6 +24,8 @@
     - learning about laser cutting
     - learning about and using LightBurn
     - laser cutting of badges
+
+
 ![WhatsApp GIF 2025-06-24 at 16 11 01](https://github.com/user-attachments/assets/4688afab-f686-42c6-bacf-11bdaec65e89)
 3. Wood working workshop day2
     - finishing up of base and handle
