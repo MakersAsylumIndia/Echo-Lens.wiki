@@ -1,10 +1,10 @@
 📅Timetable
-> 10:00      Morning brief & Daily Challenge
-> 11:00      3D Printing  + Laser Cutting
-> 01:30      Lunch
-> 02:15      Power Tools / Team Work
-> 05:00      Story Telling Workshop with Safdar, Founder Lighthouse Studios
-> 05:30      GitHub
+* 10:00      Morning brief & Daily Challenge
+* 11:00      3D Printing  + Laser Cutting
+* 01:30      Lunch
+* 02:15      Power Tools / Team Work
+* 05:00      Story Telling Workshop with Safdar, Founder Lighthouse Studios
+* 05:30      GitHub
 
 🎯 Objective
 1. Finish the base and handle of our stamps
