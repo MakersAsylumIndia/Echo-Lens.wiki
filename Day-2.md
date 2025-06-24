@@ -20,13 +20,13 @@
     - learning how to use BambuStudio
     - designing our stencils
     - 3d-printing our stencils
+
+https://github.com/user-attachments/assets/8abb4810-e8bc-48ac-89bd-4879e062724c
+
 2. Laser cutting workshop with Fenil sir and Ajith sir
     - learning about laser cutting
     - learning about and using LightBurn
     - laser cutting of badges
-
-
-https://github.com/user-attachments/assets/8abb4810-e8bc-48ac-89bd-4879e062724c
 
 
 
