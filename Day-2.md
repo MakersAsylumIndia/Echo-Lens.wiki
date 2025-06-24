@@ -39,10 +39,15 @@ https://github.com/user-attachments/assets/8abb4810-e8bc-48ac-89bd-4879e062724c
     - learning how to safely use drills
     - learning how to safely use belt grinder/sander
     - Putting together our stamp
+
+
 4. updating our GitHub wiki page
 
 📝 Observations
-1. 
+1. There are many different types of materials of filament and each have a different purpose
+2. design orientations and supports for 3d-prints are very important
+
 
 🛠 Next Steps
-1. 
+    - 3d-printing the sides of the frames
+    - Planning how we can fit our circuit inside the frames
