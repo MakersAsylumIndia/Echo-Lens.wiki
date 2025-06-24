@@ -1,4 +1,4 @@
-📅Timetable
+![Welcome](file:///C:/Users/Kulkarnis/Desktop/wiki/IMG20250623101107.jpg)📅Timetable
 10:00 - Welcome
 10:30 - Intro talk
 10:45 - Ice Breaker
