@@ -6,12 +6,14 @@
 * 05:00      Story Telling Workshop with Safdar, Founder Lighthouse Studios
 * 05:30      GitHub
 
+
 🎯 Objective
 1. Finish the base and handle of our stamps
 2. learn 3d-printing and laser cutting
 3. 3d printing our stamp
 4. laser cutting our badges
 5. update the daily GitHub wiki page
+
 
 🧪 What We Did
 1. 3d printing workshop with Yash sir, Anool sir and Fenil sir
