@@ -9,6 +9,7 @@
 * 16:30 Project planning & Meeting your mentors
 * 17:30 Indroduction to Github
 
+
 🎯 Objective
 1. Setting a work plan for our project:
   -testing to see if the parts are working 
@@ -17,6 +18,7 @@
 3. Learning Soldering
 4. Learing how to use hand tools
 5. Documenting using Github
+
 
 🧪 What We Did
 
@@ -28,10 +30,12 @@
 6. Made the base and the handle of a stamp
 7. Created Github accounts and started documenting 
 
+
 📝 Observations
 1. The Similarities of the Cohort
 2. The Difficutly to Soldering 
 3. The hardwork behind Hand Tools
+
 
  🛠 Next Steps
 1. Fitting project curcit into side of 3D pringted glasses
