@@ -1,9 +1,9 @@
 📅Timetable
-10:00      Morning brief & Daily Challenge
-10:30      Team project
-01:00      Lunch
-01:30      Project Work
-05:30      GitHub
+* 10:00      Morning brief & Daily Challenge
+* 10:30      Team project
+* 01:00      Lunch
+* 01:30      Project Work
+* 05:30      GitHub
 
 🎯 Objective
 1. Make a functioning prototype of our project
