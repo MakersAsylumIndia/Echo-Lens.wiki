@@ -2,7 +2,7 @@
 * 10:00 Welcome
 * 10:30 Intro talk
 * 10:45 Ice Breaker
-* 11:00 Team work:project discussion
+* 11:00 Team work/project discussion
 * 13:00 Lunch
 * 14:00 Soldering
 * 15:00 Hand Tools
@@ -26,7 +26,7 @@
 2. Mapped the basic curcuitry for our Project
 3. Learned the saftey precutions to safely solder
 4. Make a blinky badge by soldering 
-5. Learned the Saftey precutions to be taken in the workshop
+5. Learned the Safety precutions to be taken in the workshop
 6. Made the base and the handle of a stamp
 7. Created Github accounts and started documenting 
 
