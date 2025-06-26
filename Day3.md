@@ -12,7 +12,7 @@
 4. Update GitHub
 
 🧪 What We Did
-1. Make a functioning prototype on the breadboard
+1. Make a functioning prototype on the breadboard with only one transducer
 
 <img width="887" alt="Screenshot 2025-06-25 at 5 26 46 PM" src="https://github.com/user-attachments/assets/63a474a5-9cf7-4329-8de8-9e5ef167ea29" />
 
