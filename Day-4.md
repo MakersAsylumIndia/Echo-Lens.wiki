@@ -13,7 +13,7 @@
 3. testing prototype with different audio samples
 4. Gaining feedback from mentors
 5. Make a circuit diagram on Sirkit Designer IDE
-6.Remove problem of Bone conducting transducers overheating quickly
+6. Remove problem of Bone conducting transducers overheating quickly
 
 🧪 What We Did
 1. Removed background noise and static from microphone by implementing capacitors and resistors between the the two modules
