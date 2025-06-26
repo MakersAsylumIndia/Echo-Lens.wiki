@@ -6,6 +6,7 @@
 * 17:00 Github Updation
 * 18:00 Board Games & Pizza's
 
+
 🎯 Objective
 1. Improving sound quality of prototype 
 2. Adding another microphone for a stereo setup
