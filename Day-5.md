@@ -4,7 +4,7 @@
 * 10:30 - Team work with mentors
 * 1:00  - Lunch
 * 2:00  - Team work with mentors
-* 15:30 - Github Updation
+* 5:30 - Github Updation
 🎯 Objective
 1. Solder the circuit working on bread board onto PCB
 2. Lazer Cut a foam model of glasses and test to fix and design problems 
